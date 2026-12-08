@@ -445,6 +445,8 @@ web3百科全书👏🏻 打造 web3 全球第一中文资源
 
 [Fortmatic](https://fortmatic.com/) 基于javascript的钱包
 
+[IMBA Wallet](https://imbawallet.com/) 多链加密钱包（Web + Telegram Mini App @imbawallet_bot），支持 USDT/TON/BTC 充值、即时虚拟 Visa/Mastercard 卡（Apple Pay/Google Pay）、旅行 eSIM 及 B2B Ed25519 API/MCP
+
 [CFWeb3](https://github.com/cloudflare/cfweb3) web3应用示例
 
 
