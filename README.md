@@ -690,6 +690,8 @@ truffle插件：
 
 ## 工具站点
 
+[Holosol - 免 API Key 多链 x402 v2 RPC、MCP 与链上可验证策略网关（Solana + 13 EVM 链 + Zcash）](https://holosol.xyz/)
+
 [web3 serveless](https://admin.moralis.io/) 无后台开发web3
 
 [以太坊ETH区块链浏览器-Tokenview](https://eth.tokenview.com/)
