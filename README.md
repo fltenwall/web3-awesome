@@ -1,4 +1,4 @@
-# web3-awesome
+﻿# web3-awesome
 web3百科全书👏🏻 打造 web3 全球第一中文资源
 
 ## 学习资料
@@ -410,6 +410,7 @@ web3百科全书👏🏻 打造 web3 全球第一中文资源
 [使用web3.js开发以太坊DApp教程](https://www.moesif.com/blog/blockchain/ethereum/Tutorial-for-building-Ethereum-Dapp-with-Integrated-Error-Monitoring/)
 
 ## 开源项目
+- [OxWallet & OxPay](https://oxwallet.app/oxpay) - Non-custodial Telegram Web3 wallet & zero-KYC crypto payment gateway (0.5% fee, `/paylink`, 25 MIT e-commerce plugins).
 
 ### 
 
@@ -870,5 +871,6 @@ truffle插件：
 #### IPNS
 
 ### 开发技术
+
 
 
